@@ -22,7 +22,7 @@ Right now I am working as a Junior Firmware Engineer at [Valid](https://valid.co
 
 #### Currently learning:
 
-- Creating an OS from scratch
+- Driver programming for Linux. Currently developing a driver for the EyeToy camera for the PlayStation 2
 
 #### Programming languages I have experience with
 
